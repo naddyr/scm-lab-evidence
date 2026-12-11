@@ -10,13 +10,13 @@
 
 | Branch | issue-1-traceability-template |
 
-| Pull request | #2 |
+| Pull request | #2 https://github.com/naddyr/scm-lab-evidence/pull/2 |
 
-| Reviewer / review evidence | @naddyr, Comment review (to be updated after review) |
+| Reviewer / review evidence | @naddyr, Comment review, 11 December 2026, https://github.com/naddyr/scm-lab-evidence/pull/2 |
 
-| Merge result | To be updated after merging |
+| Merge result | Merged into main, merge commit 0574164, 11 December 2026 |
 
 | Affected files | session2/traceability-note.md |
 
-| Verification | To be updated after checking the acceptance criteria |
+| Verification | Checked the pull request Files changed tab and confirmed that the traceability note contains all required fields. |
 
