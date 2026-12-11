@@ -10,7 +10,7 @@
 
 | Branch | issue-1-traceability-template |
 
-| Pull request | #M (to be updated after creating the PR) |
+| Pull request | #2 |
 
 | Reviewer / review evidence | @naddyr, Comment review (to be updated after review) |
 
